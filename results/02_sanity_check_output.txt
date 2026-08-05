@@ -1,0 +1,254 @@
+Loading data...
+
+============================================================
+DATA STRUCTURE
+============================================================
+Shape: 100,000 cells x 3 genes
+
+obs (cell metadata) columns: ['cell_type', 'disease', 'assay', 'donor_id']
+var (gene metadata) columns: ['soma_joinid', 'feature_id', 'feature_name', 'feature_type', 'feature_length', 'nnz', 'n_measured_obs']
+obsm keys (embeddings): ['scvi']
+scVI embedding shape: (100000, 50)
+
+============================================================
+CELL METADATA (obs)
+============================================================
+
+--- Disease breakdown ---
+disease
+COVID-19    50000
+normal      50000
+
+--- Cell types (all) ---
+Total unique cell types: 131
+cell_type
+naive thymus-derived CD4-positive, alpha-beta T cell                          9843
+B cell                                                                        7765
+CD8-positive, alpha-beta T cell                                               7366
+CD14-positive, CD16-negative classical monocyte                               7347
+classical monocyte                                                            6482
+CD4-positive, alpha-beta T cell                                               6276
+central memory CD4-positive, alpha-beta T cell                                5836
+CD16-positive, CD56-dim natural killer cell, human                            4436
+natural killer cell                                                           3994
+CD14-positive monocyte                                                        3829
+naive B cell                                                                  3399
+naive thymus-derived CD8-positive, alpha-beta T cell                          3219
+mature alpha-beta T cell                                                      3078
+effector memory CD8-positive, alpha-beta T cell                               2643
+effector memory CD4-positive, alpha-beta T cell                               2404
+mucosal invariant T cell                                                      1410
+CD4-positive, alpha-beta memory T cell                                        1310
+memory B cell                                                                 1299
+CD14-low, CD16-positive monocyte                                              1152
+monocyte                                                                      1048
+hematopoietic precursor cell                                                   938
+non-classical monocyte                                                         881
+mature gamma-delta T cell                                                      815
+hematopoietic multipotent progenitor cell                                      748
+mature NK T cell                                                               732
+CD8-positive, alpha-beta memory T cell                                         727
+blood cell                                                                     725
+gamma-delta T cell                                                             672
+effector CD8-positive, alpha-beta T cell                                       629
+central memory CD8-positive, alpha-beta T cell                                 605
+platelet                                                                       514
+CD16-negative, CD56-bright natural killer cell, human                          500
+myeloid cell                                                                   423
+plasmablast                                                                    363
+regulatory T cell                                                              332
+dendritic cell                                                                 323
+T cell                                                                         321
+memory regulatory T cell                                                       310
+transitional stage B cell                                                      303
+CD1c-positive myeloid dendritic cell                                           298
+naive regulatory T cell                                                        268
+plasmacytoid dendritic cell                                                    267
+CD8-positive, alpha-beta cytotoxic T cell                                      255
+plasma cell                                                                    239
+conventional dendritic cell                                                    216
+intermediate monocyte                                                          205
+neutrophil                                                                     202
+erythrocyte                                                                    200
+T-helper 22 cell                                                               195
+T follicular helper cell                                                       180
+megakaryocyte                                                                  158
+Be cell                                                                        155
+CD4-positive, alpha-beta cytotoxic T cell                                      149
+double negative thymocyte                                                      138
+CD4-positive helper T cell                                                     123
+class switched memory B cell                                                   115
+CD14-positive, CD16-positive monocyte                                          105
+unknown                                                                         90
+double-positive, alpha-beta thymocyte                                           84
+immature B cell                                                                 71
+CD8aa(I) thymocyte                                                              63
+double negative T regulatory cell                                               60
+IgG plasma cell                                                                 56
+effector CD4-positive, alpha-beta T cell                                        50
+IgG-negative class switched memory B cell                                       45
+myeloid dendritic cell                                                          44
+lymphocyte                                                                      42
+memory CCR4-positive regulatory T cell                                          40
+unswitched memory B cell                                                        40
+effector memory CD8-positive, alpha-beta T cell, terminally differentiated      39
+malignant cell                                                                  36
+activated CD4-positive, alpha-beta T cell                                       35
+alpha-beta T cell                                                               33
+IgA plasma cell                                                                 33
+dendritic cell, human                                                           33
+CD34-positive, CD38-negative hematopoietic stem cell                            33
+progenitor cell                                                                 32
+mature B cell                                                                   31
+naive T cell                                                                    31
+plasmacytoid dendritic cell, human                                              29
+hematopoietic stem cell                                                         29
+cord blood hematopoietic stem cell                                              25
+innate lymphoid cell                                                            21
+granulocyte                                                                     21
+CD8-positive, alpha-beta regulatory T cell                                      21
+IgG plasmablast                                                                 20
+macrophage                                                                      20
+professional antigen presenting cell                                            19
+megakaryocyte-erythroid progenitor cell                                         19
+CD141-positive myeloid dendritic cell                                           19
+immature neutrophil                                                             19
+CD4-positive, alpha-beta thymocyte                                              17
+IgA plasmablast                                                                 15
+IgG memory B cell                                                               15
+immature innate lymphoid cell                                                   15
+ILC1, human                                                                     14
+IgM plasma cell                                                                 13
+cytotoxic T cell                                                                13
+common myeloid progenitor                                                       12
+activated CD8-positive, alpha-beta T cell, human                                11
+activated CD4-positive, alpha-beta T cell, human                                11
+erythroid progenitor cell, mammalian                                            11
+T-helper 1 cell                                                                 10
+memory T cell                                                                    9
+CD8-positive, alpha-beta thymocyte                                               9
+Axl+ dendritic cell, human                                                       8
+activated CD8-positive, alpha-beta T cell                                        7
+common lymphoid progenitor                                                       7
+CD4-positive, CD25-positive, alpha-beta regulatory T cell                        6
+CD8-positive, alpha-beta memory T cell, CD45RO-positive                          5
+enucleated reticulocyte                                                          5
+effector memory CD4-positive, alpha-beta T cell, terminally differentiated       4
+mononuclear phagocyte                                                            4
+mast cell                                                                        4
+stem cell                                                                        4
+pre-conventional dendritic cell                                                  3
+CD4-negative, CD8-negative, alpha-beta intraepithelial T cell                    3
+erythroid progenitor cell                                                        3
+type I NK T cell                                                                 2
+lymphoid lineage restricted progenitor cell                                      1
+pro-B cell                                                                       1
+decidual natural killer cell, human                                              1
+antibody secreting cell                                                          1
+basophil mast progenitor cell                                                    1
+myeloid lineage restricted progenitor cell                                       1
+peripheral blood mononuclear cell                                                1
+group 2 innate lymphoid cell, human                                              1
+precursor B cell                                                                 1
+activated type II NK T cell                                                      1
+common dendritic progenitor                                                      1
+T-helper 2 cell                                                                  1
+
+--- Assay breakdown ---
+assay
+10x 3' v3                                          35334
+10x 5' v2                                          21511
+10x 5' v1                                          19214
+10x 3' transcription profiling                      7653
+10x 3' v2                                           6532
+10x 5' transcription profiling                      6379
+ScaleBio single cell RNA sequencing                 2445
+Seq-Well                                             454
+microwell-seq                                        135
+particle-templated instant partition sequencing       74
+HIVE CLX Single-Cell RNAseq Solution                  65
+BD Rhapsody Whole Transcriptome Analysis              50
+10x gene expression flex                              45
+Asteria scRNA-seq kit                                 32
+Parse Evercode Whole Transcriptome v2                 26
+BD Rhapsody Targeted mRNA                             23
+Smart-seq2                                            16
+10x 3' v1                                             12
+
+--- Donors ---
+Total unique donors: 2680
+disease
+COVID-19     528
+normal      2153
+
+============================================================
+GENE METADATA (var)
+============================================================
+   soma_joinid       feature_id feature_name    feature_type  feature_length       nnz  n_measured_obs
+0         3713  ENSG00000170458         CD14  protein_coding            1498  14361049       158603389
+1         7649  ENSG00000148773        MKI67  protein_coding             733   5322337       158088260
+2        19405  ENSG00000211896        IGHG1       IG_C_gene            1128   3172491       128469861
+
+============================================================
+EXPRESSION MATRIX (X) SANITY CHECK
+============================================================
+Matrix type: <class 'scipy.sparse._csr.csr_matrix'>
+Dtype: float32
+Min value: 0.0
+Max value: 2982.0
+Mean value: 0.6492
+Fraction zeros: 0.916
+Contains negative values: False
+Contains NaN: False
+
+--- Per-gene expression stats ---
+  CD14:
+    Non-zero cells: 19,367 (19.4%)
+    Mean (all): 1.005
+    Mean (non-zero): 5.189
+    Max: 139
+  MKI67:
+    Non-zero cells: 1,585 (1.6%)
+    Mean (all): 0.056
+    Mean (non-zero): 3.550
+    Max: 97
+  IGHG1:
+    Non-zero cells: 4,287 (4.3%)
+    Mean (all): 0.887
+    Mean (non-zero): 20.681
+    Max: 2982
+
+============================================================
+scVI EMBEDDING SANITY CHECK
+============================================================
+Shape: (100000, 50)
+Dtype: float32
+NaN count: 0
+Min: -6.6562
+Max: 5.1250
+Mean: -0.0139
+Std: 0.3735
+
+============================================================
+CELL TYPE x DISEASE CROSSTAB (top 15 cell types)
+============================================================
+disease                                               COVID-19  normal  total
+cell_type                                                                    
+naive thymus-derived CD4-positive, alpha-beta T cell      1742    8101   9843
+B cell                                                    6718    1047   7765
+CD8-positive, alpha-beta T cell                           6351    1015   7366
+CD14-positive, CD16-negative classical monocyte           3057    4290   7347
+classical monocyte                                        5560     922   6482
+CD4-positive, alpha-beta T cell                           4995    1281   6276
+central memory CD4-positive, alpha-beta T cell             675    5161   5836
+CD16-positive, CD56-dim natural killer cell, human        1482    2954   4436
+natural killer cell                                       2415    1579   3994
+CD14-positive monocyte                                    2047    1782   3829
+naive B cell                                              1012    2387   3399
+naive thymus-derived CD8-positive, alpha-beta T cell       615    2604   3219
+mature alpha-beta T cell                                  2900     178   3078
+effector memory CD8-positive, alpha-beta T cell            251    2392   2643
+effector memory CD4-positive, alpha-beta T cell             32    2372   2404
+
+
+Sanity check complete.

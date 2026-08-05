@@ -1,0 +1,29 @@
+# Data files (large, downloaded from Census)
+data/
+*.h5ad
+
+# Skills directory (external, not part of this project)
+hcls-agent-skills/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+*.egg
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Virtual environments
+.venv/
+venv/
+env/

@@ -1,0 +1,66 @@
+/home/ubuntu/projects/scrnaseq/results/03_umap_visualization.py:135: FutureWarning: The default of observed=False is deprecated and will be changed to True in a future version of pandas. Pass observed=False to retain current behavior or observed=True to adopt the future default and silence this warning.
+  prop_df["proportion"] = prop_df.groupby("disease")["count"].transform(lambda x: x / x.sum())
+Loading data...
+Loaded: 100,000 cells
+
+Grouping rare cell types...
+  Major types (>=1%): 20
+  Grouped into 'Other': 15,864 cells
+
+Computing neighbors from scVI embedding...
+Computing UMAP...
+  Done.
+
+Preparing marker gene expression for plots...
+
+Generating Plot 1: Cell type UMAP...
+  Saved umap_celltype.png
+Generating Plot 2: Disease overlay...
+  Saved umap_disease.png
+Generating Plot 3: Split by condition...
+  Saved umap_split.png
+Generating Plot 4: Cell type proportions...
+  Saved celltype_proportions.png
+Generating Plot 5: Marker gene UMAPs...
+  Saved umap_markers.png
+Generating Plot 6: Assay diagnostic...
+  Saved umap_assay.png
+
+============================================================
+SUMMARY STATISTICS FOR INTERPRETATION
+============================================================
+
+--- Cell type proportions (COVID vs Normal) ---
+disease                                               COVID-19  normal  fold_change
+cell_type_grouped                                                                  
+mature alpha-beta T cell                                0.0580  0.0036      12.9386
+B cell                                                  0.1344  0.0209       6.1696
+CD8-positive, alpha-beta T cell                         0.1270  0.0203       6.0103
+classical monocyte                                      0.1112  0.0184       5.7716
+CD4-positive, alpha-beta T cell                         0.0999  0.0256       3.7904
+CD4-positive, alpha-beta memory T cell                  0.0210  0.0052       3.5192
+monocyte                                                0.0154  0.0056       2.4894
+natural killer cell                                     0.0483  0.0316       1.5132
+CD14-positive monocyte                                  0.0409  0.0356       1.1447
+Other                                                   0.1563  0.1610       0.9706
+CD14-positive, CD16-negative classical monocyte         0.0611  0.0858       0.7159
+CD16-positive, CD56-dim natural killer cell, human      0.0296  0.0591       0.5100
+naive B cell                                            0.0202  0.0477       0.4358
+memory B cell                                           0.0048  0.0212       0.2592
+naive thymus-derived CD8-positive, alpha-beta T cell    0.0123  0.0521       0.2506
+naive thymus-derived CD4-positive, alpha-beta T cell    0.0348  0.1620       0.2199
+mucosal invariant T cell                                0.0040  0.0242       0.1984
+central memory CD4-positive, alpha-beta T cell          0.0135  0.1032       0.1391
+effector memory CD8-positive, alpha-beta T cell         0.0050  0.0478       0.1233
+CD14-low, CD16-positive monocyte                        0.0016  0.0214       0.1159
+effector memory CD4-positive, alpha-beta T cell         0.0006  0.0474       0.0339
+
+--- Plasmablast count ---
+  Total plasmablasts: 398
+disease
+COVID-19    362
+normal       36
+
+
+All figures saved to results/figures/
+Done!
