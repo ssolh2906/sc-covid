@@ -5,13 +5,18 @@ Fetches a balanced subsample (50K per condition) with scVI embeddings
 and 3 marker genes, then saves as an h5ad file to data/.
 """
 
+from pathlib import Path
+
 import cellxgene_census
 import numpy as np
 
 # Config
 N_PER_CONDITION = 50_000
 SEED = 42
-OUTPUT_PATH = "/home/ubuntu/projects/scrnaseq/data/covid_vs_healthy_blood.h5ad"
+# Resolve relative to the repo root so this runs on any machine
+REPO_ROOT = Path(__file__).resolve().parent.parent
+OUTPUT_PATH = str(REPO_ROOT / "data" / "covid_vs_healthy_blood.h5ad")
+Path(OUTPUT_PATH).parent.mkdir(parents=True, exist_ok=True)
 
 np.random.seed(SEED)
 
